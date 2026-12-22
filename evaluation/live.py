@@ -67,7 +67,7 @@ def run(repo_root:Path,model:str,out:Path):
         rev=subprocess.run(["git","rev-parse","HEAD"],cwd=repo_root/repo,capture_output=True,text=True)
         source_revisions[repo]=rev.stdout.strip() if rev.returncode==0 else None
     report={"source_revisions":source_revisions,"status":"executed","model":model,"model_digest":digest,"ollama_version":version,
-            "scope":"small synthetic verification; RAG uses lexical retrieval with live evidence selection",
+            "scope":"small synthetic verification; RAG uses lexical retrieval with live evidence selection; planner results include deterministic grounding guards",
             "project_summary":{k:{"correct":sum(x["correct"] for x in v),"cases":len(v),"errors":sum(x["error"] is not None for x in v)} for k,v in results.items()},
             "projects":results,"llm_eval":eval_report}
     out.write_text(json.dumps(report,indent=2)+"\n");print(json.dumps(report["project_summary"],indent=2));print(eval_report["metrics"])

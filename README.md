@@ -131,4 +131,18 @@ The first cross-project run used real local Ollama **qwen3:0.6b** on a CPU runne
 | Analytics plan and SQL | 0/4 | 4 |
 | Evidence evaluation | 8/10 | 0 |
 
-The live evidence adapter achieved 75% exact citation validity, compared with 100% for the deterministic lexical adapter on this small dataset. This is a genuine limitation, not a general reliability guarantee. RAG's out-of-scope example may abstain before calling the model. No production performance claim is made. The agent and analytics planners now use constrained JSON schemas; their follow-up results will be reported separately rather than replacing the initial measurements.
+The live evidence adapter achieved 75% exact citation validity, compared with 100% for the deterministic lexical adapter on this small dataset. This is a genuine limitation, not a general reliability guarantee. RAG's out-of-scope example may abstain before calling the model. No production performance claim is made. The agent and analytics planners now use constrained JSON schemas; their follow-up results are recorded separately below rather than replacing the initial measurements.
+
+
+### Schema-constrained follow-up
+
+[Measured report](evaluation/live_schema_results.json) · [GitHub Actions run](https://github.com/MyGitmyth/llm-eval-observability/actions/runs/51084581126)
+
+| Component | Initial correct | Schema-constrained correct | Follow-up errors |
+|---|---:|---:|---:|
+| RAG evidence selection pipeline | 4/4 | 4/4 | 0 |
+| Agent intent planner | 1/4 | 3/4 | 0 |
+| Analytics plan and SQL | 0/4 | 2/4 | 0 |
+| Evidence evaluation | 8/10 | 8/10 | 0 |
+
+The schema improved structural validity, not semantic reliability. An unrelated agent request was still misclassified as a leave request; two analytics plans invented filters. These are examples of why typed JSON is not enough. The next implementation requires explicit user dates for leave proposals and deterministically grounds analytics scope in the question; see each repository for its guard tests. The comparison reuses the same small cases, so it is a diagnostic iteration, not a held-out evaluation.

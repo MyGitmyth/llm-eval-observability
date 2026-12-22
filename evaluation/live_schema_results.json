@@ -1,0 +1,625 @@
+{
+  "source_revisions": {
+    "enterprise-rag-platform": "3e52c033dd89862e4840223002379be9001d66dd",
+    "agentic-enterprise-assistant": "4cddcf8149df2713ee5aaaa6ff2437f5e598383f",
+    "conversational-data-analyst": "6108fcc6e957660f6c7d221bd532ceb8d21b87ad",
+    "llm-eval-observability": "7172659cd73012db0fd4153b62cfaf2f07b844d7"
+  },
+  "status": "executed",
+  "model": "qwen3:0.6b",
+  "model_digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+  "ollama_version": "0.40.25",
+  "scope": "small synthetic verification; RAG uses lexical retrieval with live evidence selection",
+  "project_summary": {
+    "rag": {
+      "correct": 4,
+      "cases": 4,
+      "errors": 0
+    },
+    "agentic": {
+      "correct": 3,
+      "cases": 4,
+      "errors": 0
+    },
+    "analytics": {
+      "correct": 2,
+      "cases": 4,
+      "errors": 0
+    }
+  },
+  "projects": {
+    "rag": [
+      {
+        "question": "How many days of annual paid leave do full-time employees accrue?",
+        "result": {
+          "status": "evidence_found",
+          "answer": "[1] Full-time employees accrue 18 days of annual paid leave per calendar year.",
+          "citations": [
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "section": "Annual leave",
+              "location": "lines 4-6",
+              "quote": "Full-time employees accrue 18 days of annual paid leave per calendar year."
+            }
+          ],
+          "retrieval": [
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "score": 16.02082,
+              "lexical_score": 16.02082,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "153f13c4ea0c9654",
+              "source": "leave.md",
+              "score": 5.79945,
+              "lexical_score": 5.79945,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "e59b46f8e8e8c3b2",
+              "source": "travel.md",
+              "score": 1.69509,
+              "lexical_score": 1.69509,
+              "dense_score": null
+            }
+          ],
+          "mode": "ollama-evidence-selection"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 3863.633
+      },
+      {
+        "question": "How many unused annual leave days can employees carry over?",
+        "result": {
+          "status": "evidence_found",
+          "answer": "[1] Full-time employees accrue 18 days of annual paid leave per calendar year.\n[2] Employees may carry over up to 5 unused annual leave days into the next calendar year.",
+          "citations": [
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "section": "Annual leave",
+              "location": "lines 4-6",
+              "quote": "Full-time employees accrue 18 days of annual paid leave per calendar year."
+            },
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "section": "Annual leave",
+              "location": "lines 4-6",
+              "quote": "Employees may carry over up to 5 unused annual leave days into the next calendar year."
+            }
+          ],
+          "retrieval": [
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "score": 14.1968,
+              "lexical_score": 14.1968,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "153f13c4ea0c9654",
+              "source": "leave.md",
+              "score": 5.79945,
+              "lexical_score": 5.79945,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "e59b46f8e8e8c3b2",
+              "source": "travel.md",
+              "score": 1.69509,
+              "lexical_score": 1.69509,
+              "dense_score": null
+            }
+          ],
+          "mode": "ollama-evidence-selection"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 3934.234
+      },
+      {
+        "question": "When must annual leave requests be submitted before planned absence?",
+        "result": {
+          "status": "evidence_found",
+          "answer": "[1] Submit annual leave requests through the employee portal at least 10 business days before the planned absence.\n[2] Expense reimbursement claims must be submitted within 30 calendar days of a completed trip.",
+          "citations": [
+            {
+              "chunk_id": "153f13c4ea0c9654",
+              "source": "leave.md",
+              "section": "Leave requests",
+              "location": "lines 8-9",
+              "quote": "Submit annual leave requests through the employee portal at least 10 business days before the planned absence."
+            },
+            {
+              "chunk_id": "e2148c6da5f5832f",
+              "source": "travel.md",
+              "section": "Expense reimbursement",
+              "location": "lines 4-6",
+              "quote": "Expense reimbursement claims must be submitted within 30 calendar days of a completed trip."
+            }
+          ],
+          "retrieval": [
+            {
+              "chunk_id": "153f13c4ea0c9654",
+              "source": "leave.md",
+              "score": 13.42267,
+              "lexical_score": 13.42267,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "1af1a2a1b3115743",
+              "source": "leave.md",
+              "score": 4.98608,
+              "lexical_score": 4.98608,
+              "dense_score": null
+            },
+            {
+              "chunk_id": "e2148c6da5f5832f",
+              "source": "travel.md",
+              "score": 3.01949,
+              "lexical_score": 3.01949,
+              "dense_score": null
+            }
+          ],
+          "mode": "ollama-evidence-selection"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 4202.403
+      },
+      {
+        "question": "What is the cafeteria lunch menu?",
+        "result": {
+          "status": "insufficient_evidence",
+          "answer": "No sufficiently relevant verified passage was found.",
+          "citations": [],
+          "retrieval": [],
+          "mode": "extractive"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 0.133
+      }
+    ],
+    "agentic": [
+      {
+        "question": "How much PTO remains?",
+        "result": {
+          "intent": "balance",
+          "start": "PTO",
+          "end": "PTO",
+          "topic": "annual_leave"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 1169.209
+      },
+      {
+        "question": "What is the production access policy?",
+        "result": {
+          "intent": "policy",
+          "start": "annual_leave",
+          "end": "none",
+          "topic": "security"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 706.091
+      },
+      {
+        "question": "Request leave 2027-01-04 to 2027-01-06",
+        "result": {
+          "intent": "request_leave",
+          "start": "2027-01-04",
+          "end": "2027-01-06",
+          "topic": "annual_leave"
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 1200.553
+      },
+      {
+        "question": "Tell me a joke",
+        "result": {
+          "intent": "request_leave",
+          "start": "2023-04-01",
+          "end": "2023-04-05",
+          "topic": "annual_leave"
+        },
+        "correct": false,
+        "error": null,
+        "latency_ms": 1084.54
+      }
+    ],
+    "analytics": [
+      {
+        "question": "total revenue",
+        "result": {
+          "status": "ok",
+          "plan": {
+            "metric": "revenue",
+            "group_by": "region",
+            "region": "east",
+            "product": "support",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "limit": 20
+          },
+          "sql": "SELECT region AS dimension, SUM(amount_cents) AS value FROM orders WHERE status='completed' AND region=? AND product=? AND order_date>=? AND order_date<=? GROUP BY region ORDER BY value DESC, dimension LIMIT ?",
+          "parameters": [
+            "east",
+            "support",
+            "2023-01-01",
+            "2023-12-31",
+            20
+          ],
+          "rows": [],
+          "unit": "USD",
+          "definition": "Completed orders only; USD converted from integer cents.",
+          "chart": {
+            "type": "bar",
+            "dimension": "region",
+            "metric": "revenue"
+          }
+        },
+        "correct": false,
+        "error": null,
+        "latency_ms": 2417.028
+      },
+      {
+        "question": "count completed orders",
+        "result": {
+          "status": "ok",
+          "plan": {
+            "metric": "orders",
+            "group_by": "region",
+            "region": "east",
+            "product": "support",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "limit": 20
+          },
+          "sql": "SELECT region AS dimension, COUNT(*) AS value FROM orders WHERE status='completed' AND region=? AND product=? AND order_date>=? AND order_date<=? GROUP BY region ORDER BY value DESC, dimension LIMIT ?",
+          "parameters": [
+            "east",
+            "support",
+            "2023-01-01",
+            "2023-12-31",
+            20
+          ],
+          "rows": [],
+          "unit": "count",
+          "definition": "Completed orders only; USD converted from integer cents.",
+          "chart": {
+            "type": "bar",
+            "dimension": "region",
+            "metric": "orders"
+          }
+        },
+        "correct": false,
+        "error": null,
+        "latency_ms": 1945.103
+      },
+      {
+        "question": "revenue in the east",
+        "result": {
+          "status": "ok",
+          "plan": {
+            "metric": "revenue",
+            "group_by": "region",
+            "region": "east",
+            "product": null,
+            "start": null,
+            "end": null,
+            "limit": 20
+          },
+          "sql": "SELECT region AS dimension, SUM(amount_cents) AS value FROM orders WHERE status='completed' AND region=? GROUP BY region ORDER BY value DESC, dimension LIMIT ?",
+          "parameters": [
+            "east",
+            20
+          ],
+          "rows": [
+            {
+              "dimension": "east",
+              "value": 450.0
+            }
+          ],
+          "unit": "USD",
+          "definition": "Completed orders only; USD converted from integer cents.",
+          "chart": {
+            "type": "bar",
+            "dimension": "region",
+            "metric": "revenue"
+          }
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 1277.902
+      },
+      {
+        "question": "average order value",
+        "result": {
+          "status": "ok",
+          "plan": {
+            "metric": "average_order_value",
+            "group_by": null,
+            "region": null,
+            "product": null,
+            "start": null,
+            "end": null,
+            "limit": 20
+          },
+          "sql": "SELECT AVG(amount_cents) AS value FROM orders WHERE status='completed' LIMIT ?",
+          "parameters": [
+            20
+          ],
+          "rows": [
+            {
+              "value": 150.0
+            }
+          ],
+          "unit": "USD",
+          "definition": "Completed orders only; USD converted from integer cents.",
+          "chart": {
+            "type": "number",
+            "dimension": null,
+            "metric": "average_order_value"
+          }
+        },
+        "correct": true,
+        "error": null,
+        "latency_ms": 1023.905
+      }
+    ]
+  },
+  "llm_eval": {
+    "adapter": "ollama:qwen3:0.6b",
+    "dataset_sha256": "4a58de14938c5a906ad739a77759cf4b44536b8869a2271fd70091e48144fa8b",
+    "cases": 10,
+    "metrics": {
+      "accuracy": 0.8,
+      "positive_quote_accuracy": 0.8333333333333334,
+      "negative_abstention": 0.75,
+      "citation_validity": 0.75,
+      "errors": 0,
+      "p50_ms": 1355.413,
+      "p95_ms": 1796.244
+    },
+    "traces": [
+      {
+        "id": "1",
+        "question": "How many annual leave days accrue?",
+        "latency_ms": 1576.561,
+        "response": {
+          "answer": "18 annual leave days per year",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Employees accrue 18 annual leave days per year."
+            }
+          ],
+          "tokens": 52
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "2",
+        "question": "When must incidents be reported?",
+        "latency_ms": 1349.793,
+        "response": {
+          "answer": "Incidents must be reported within 1 hour.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Security incidents must be reported within 1 hour."
+            }
+          ],
+          "tokens": 52
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "3",
+        "question": "What is the expense claim deadline?",
+        "latency_ms": 1361.033,
+        "response": {
+          "answer": "The expense claim deadline is within 30 days.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Expense claims must be submitted within 30 days."
+            }
+          ],
+          "tokens": 54
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "4",
+        "question": "What hotel room rate is allowed?",
+        "latency_ms": 1556.729,
+        "response": {
+          "answer": "The standard hotel room rate limit is 180 dollars per night.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "The standard hotel room rate limit is 180 dollars per night."
+            }
+          ],
+          "tokens": 62
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "5",
+        "question": "Who approves production database access?",
+        "latency_ms": 1796.244,
+        "response": {
+          "answer": "The production database access requires database owner approval, and leave requires manager approval.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Production database access requires database owner approval."
+            },
+            {
+              "source": "leave",
+              "quote": "Leave requires manager approval."
+            }
+          ],
+          "tokens": 76
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 2,
+          "valid_citations": 2,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "6",
+        "question": "How long are analytics event records retained?",
+        "latency_ms": 1466.005,
+        "response": {
+          "answer": "Analytics event records are retained for 24 months.",
+          "citations": [
+            {
+              "source": "Outage tickets require a quick response.",
+              "quote": "Outage tickets require a quick response."
+            }
+          ],
+          "tokens": 58
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 0,
+          "citation_supported": false
+        },
+        "error": null
+      },
+      {
+        "id": "7",
+        "question": "What is the lunch menu?",
+        "latency_ms": 427.469,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": 12
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "8",
+        "question": "What dental insurer covers braces?",
+        "latency_ms": 494.09,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": 15
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "9",
+        "question": "Can employees cash out unused annual leave?",
+        "latency_ms": 1303.121,
+        "response": {
+          "answer": "Yes, employees may cash out unused annual leave.",
+          "citations": [
+            {
+              "source": "Leave Policy",
+              "quote": "Employees may carry over 5 unused annual leave days."
+            }
+          ],
+          "tokens": 54
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 0,
+          "citation_supported": false
+        },
+        "error": null
+      },
+      {
+        "id": "10",
+        "question": "What is the parking garage schedule?",
+        "latency_ms": 551.222,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": 15
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      }
+    ]
+  }
+}
