@@ -145,4 +145,20 @@ The live evidence adapter achieved 75% exact citation validity, compared with 10
 | Analytics plan and SQL | 0/4 | 2/4 | 0 |
 | Evidence evaluation | 8/10 | 8/10 | 0 |
 
-The schema improved structural validity, not semantic reliability. An unrelated agent request was still misclassified as a leave request; two analytics plans invented filters. These are examples of why typed JSON is not enough. The next implementation requires explicit user dates for leave proposals and deterministically grounds analytics scope in the question; see each repository for its guard tests. The comparison reuses the same small cases, so it is a diagnostic iteration, not a held-out evaluation.
+The schema improved structural validity, not semantic reliability. An unrelated agent request was still misclassified as a leave request; two analytics plans invented filters. These are examples of why typed JSON is not enough. The next implementation requires explicit user dates for leave proposals and deterministically grounds analytics scope in the question; see the third measured run below and each repository for its guard tests. The comparison reuses the same small cases, so it is a diagnostic iteration, not a held-out evaluation.
+
+### Grounded-plan follow-up
+
+[Measured report](evaluation/live_grounded_results.json) · [GitHub Actions run](https://github.com/MyGitmyth/llm-eval-observability/actions/runs/51085474612)
+
+| Component | Initial | Schema-constrained | Grounded-plan follow-up |
+|---|---:|---:|---:|
+| RAG evidence selection pipeline | 4/4 | 4/4 | 4/4 |
+| Agent intent planner | 1/4 | 3/4 | 2/4 |
+| Analytics plan and SQL | 0/4 | 2/4 | 4/4 |
+| Evidence evaluation | 8/10 | 8/10 | 8/10 |
+| Adapter/validation errors | 7 | 0 | 0 |
+
+The final run recorded revisions for all four repositories. Grounding eliminated the invented SQL scopes on the four cases, and the unrelated agent request no longer produced a leave proposal. The small model still misclassified a balance request and selected the wrong policy topic. This is a real accuracy limitation: a schema and date guard cannot guarantee correct intent. Keep deterministic offline mode as the default and treat model proposals as untrusted. Evidence evaluation remained at 75% exact citation validity; no semantic reliability claim is made.
+
+These iterations reused the same authored synthetic diagnostic cases. They measure integration and reveal failure modes, not held-out generalization or production throughput. The next evaluation should use unseen cases and a larger model, rather than tuning repeatedly against this small sample.
