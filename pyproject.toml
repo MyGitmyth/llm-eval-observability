@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "llm-eval-observability"
+version = "0.1.0"
+description = "Reproducible LLM evaluation and regression gates"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+llm-eval-observability = "llm_eval.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

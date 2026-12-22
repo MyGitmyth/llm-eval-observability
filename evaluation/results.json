@@ -1,0 +1,494 @@
+{
+  "baseline": {
+    "adapter": "first-evidence",
+    "dataset_sha256": "4a58de14938c5a906ad739a77759cf4b44536b8869a2271fd70091e48144fa8b",
+    "cases": 10,
+    "metrics": {
+      "accuracy": 0.4,
+      "positive_quote_accuracy": 0.5,
+      "negative_abstention": 0.25,
+      "citation_validity": 1.0,
+      "errors": 0,
+      "p50_ms": 0.003,
+      "p95_ms": 0.009
+    },
+    "traces": [
+      {
+        "id": "1",
+        "question": "How many annual leave days accrue?",
+        "latency_ms": 0.009,
+        "response": {
+          "answer": "Receipts are required for travel expenses.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Receipts are required for travel expenses."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "2",
+        "question": "When must incidents be reported?",
+        "latency_ms": 0.008,
+        "response": {
+          "answer": "Security incidents must be reported within 1 hour.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Security incidents must be reported within 1 hour."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "3",
+        "question": "What is the expense claim deadline?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Employees accrue annual leave.",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Employees accrue annual leave."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "4",
+        "question": "What hotel room rate is allowed?",
+        "latency_ms": 0.004,
+        "response": {
+          "answer": "The standard hotel room rate limit is 180 dollars per night.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "The standard hotel room rate limit is 180 dollars per night."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "5",
+        "question": "Who approves production database access?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Production database access requires database owner approval.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Production database access requires database owner approval."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "6",
+        "question": "How long are analytics event records retained?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Outage tickets require a quick response.",
+          "citations": [
+            {
+              "source": "support",
+              "quote": "Outage tickets require a quick response."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "7",
+        "question": "What is the lunch menu?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Annual leave requests require manager approval.",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Annual leave requests require manager approval."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "8",
+        "question": "What dental insurer covers braces?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Expenses require original receipts.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Expenses require original receipts."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "9",
+        "question": "Can employees cash out unused annual leave?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Employees may carry over 5 unused annual leave days.",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Employees may carry over 5 unused annual leave days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "10",
+        "question": "What is the parking garage schedule?",
+        "latency_ms": 0.004,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      }
+    ]
+  },
+  "candidate": {
+    "adapter": "lexical-evidence",
+    "dataset_sha256": "4a58de14938c5a906ad739a77759cf4b44536b8869a2271fd70091e48144fa8b",
+    "cases": 10,
+    "metrics": {
+      "accuracy": 0.8,
+      "positive_quote_accuracy": 0.8333333333333334,
+      "negative_abstention": 0.75,
+      "citation_validity": 1.0,
+      "errors": 0,
+      "p50_ms": 0.013000000000000001,
+      "p95_ms": 0.109
+    },
+    "traces": [
+      {
+        "id": "1",
+        "question": "How many annual leave days accrue?",
+        "latency_ms": 0.109,
+        "response": {
+          "answer": "Employees accrue 18 annual leave days per year.",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Employees accrue 18 annual leave days per year."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "2",
+        "question": "When must incidents be reported?",
+        "latency_ms": 0.017,
+        "response": {
+          "answer": "Security incidents must be reported within 1 hour.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Security incidents must be reported within 1 hour."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "3",
+        "question": "What is the expense claim deadline?",
+        "latency_ms": 0.012,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "4",
+        "question": "What hotel room rate is allowed?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "The standard hotel room rate limit is 180 dollars per night.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "The standard hotel room rate limit is 180 dollars per night."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "5",
+        "question": "Who approves production database access?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "Production database access requires database owner approval.",
+          "citations": [
+            {
+              "source": "security",
+              "quote": "Production database access requires database owner approval."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "6",
+        "question": "How long are analytics event records retained?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "Analytics event records are retained for 24 months.",
+          "citations": [
+            {
+              "source": "retention",
+              "quote": "Analytics event records are retained for 24 months."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "7",
+        "question": "What is the lunch menu?",
+        "latency_ms": 0.008,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "8",
+        "question": "What dental insurer covers braces?",
+        "latency_ms": 0.007,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "9",
+        "question": "Can employees cash out unused annual leave?",
+        "latency_ms": 0.01,
+        "response": {
+          "answer": "Employees may carry over 5 unused annual leave days.",
+          "citations": [
+            {
+              "source": "leave",
+              "quote": "Employees may carry over 5 unused annual leave days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "10",
+        "question": "What is the parking garage schedule?",
+        "latency_ms": 0.005,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      }
+    ]
+  },
+  "gate": {
+    "passed": true,
+    "regressions": [],
+    "max_allowed_drop": 0.05
+  }
+}

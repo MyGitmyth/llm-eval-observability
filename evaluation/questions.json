@@ -1,0 +1,12 @@
+[
+ {"id":"1","question":"How many annual leave days accrue?","evidence":{"travel":"Receipts are required for travel expenses.","leave":"Employees accrue 18 annual leave days per year."},"expected_fragment":"18 annual leave days","expected_source":"leave"},
+ {"id":"2","question":"When must incidents be reported?","evidence":{"security":"Security incidents must be reported within 1 hour.","travel":"Expense claims must be filed in 30 days."},"expected_fragment":"1 hour","expected_source":"security"},
+ {"id":"3","question":"What is the expense claim deadline?","evidence":{"leave":"Employees accrue annual leave.","travel":"Expense claims must be submitted within 30 days."},"expected_fragment":"30 days","expected_source":"travel"},
+ {"id":"4","question":"What hotel room rate is allowed?","evidence":{"travel":"The standard hotel room rate limit is 180 dollars per night.","security":"Privileged accounts require MFA."},"expected_fragment":"180 dollars","expected_source":"travel"},
+ {"id":"5","question":"Who approves production database access?","evidence":{"security":"Production database access requires database owner approval.","leave":"Leave requires manager approval."},"expected_fragment":"database owner","expected_source":"security"},
+ {"id":"6","question":"How long are analytics event records retained?","evidence":{"support":"Outage tickets require a quick response.","retention":"Analytics event records are retained for 24 months."},"expected_fragment":"24 months","expected_source":"retention"},
+ {"id":"7","question":"What is the lunch menu?","evidence":{"leave":"Annual leave requests require manager approval."},"expected_fragment":null,"expected_source":null},
+ {"id":"8","question":"What dental insurer covers braces?","evidence":{"travel":"Expenses require original receipts."},"expected_fragment":null,"expected_source":null},
+ {"id":"9","question":"Can employees cash out unused annual leave?","evidence":{"leave":"Employees may carry over 5 unused annual leave days."},"expected_fragment":null,"expected_source":null},
+ {"id":"10","question":"What is the parking garage schedule?","evidence":{},"expected_fragment":null,"expected_source":null}
+]
