@@ -1,0 +1,552 @@
+[
+  {
+    "id": "p01",
+    "question": "What is the meal allowance for overnight travel?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "expense": "The overnight meal allowance is 64 dollars per day.",
+      "backup": "Database backup snapshots are retained for 35 days."
+    },
+    "expected_fragment": "64 dollars",
+    "expected_source": "expense"
+  },
+  {
+    "id": "n05",
+    "question": "Who approves a refund after an invoice dispute?",
+    "evidence": {
+      "training": "Mandatory phishing training repeats every six months.",
+      "billing": "Invoice disputes must be opened within 21 calendar days.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p21",
+    "question": "What is the contract renewal notice period?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "contracts": "Contract renewal notices are due 60 calendar days before expiry.",
+      "procurement": "Purchases over 10,000 dollars require three vendor quotes."
+    },
+    "expected_fragment": "60 calendar days",
+    "expected_source": "contracts"
+  },
+  {
+    "id": "n24",
+    "question": "How often must petty cash balances be reconciled?",
+    "evidence": {
+      "purchasing": "The maximum petty cash transaction is 75 dollars.",
+      "general": "Department procedures require documented authorization.",
+      "billing": "Invoice disputes must be opened within 21 calendar days."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p13",
+    "question": "How many sample records are reviewed in a monthly data quality audit?",
+    "evidence": {
+      "quality": "The monthly data quality audit reviews 80 sample records.",
+      "travel": "Business travel permits a maximum rental car class of compact.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "80 sample records",
+    "expected_source": "quality"
+  },
+  {
+    "id": "n10",
+    "question": "Which weekday is reserved for network maintenance?",
+    "evidence": {
+      "network": "The approved network maintenance window lasts 90 minutes.",
+      "archive": "Closed purchase orders are retained for seven years.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n20",
+    "question": "Who owns the analytics catalog?",
+    "evidence": {
+      "analytics": "The analytics catalog is refreshed every Wednesday.",
+      "expense": "The overnight meal allowance is 64 dollars per day.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p07",
+    "question": "What is the database backup retention period?",
+    "evidence": {
+      "backup": "Database backup snapshots are retained for 35 days.",
+      "quality": "The monthly data quality audit reviews 80 sample records.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "35 days",
+    "expected_source": "backup"
+  },
+  {
+    "id": "p20",
+    "question": "How frequently is the analytics catalog refreshed?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "analytics": "The analytics catalog is refreshed every Wednesday.",
+      "expense": "The overnight meal allowance is 64 dollars per day."
+    },
+    "expected_fragment": "every Wednesday",
+    "expected_source": "analytics"
+  },
+  {
+    "id": "n06",
+    "question": "What is the P2 ticket resolution target?",
+    "evidence": {
+      "support": "A P2 support ticket must be acknowledged within 45 minutes.",
+      "general": "Department procedures require documented authorization.",
+      "inventory": "Offboarded staff must return equipment within five business days."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n18",
+    "question": "What is the second on-call escalation delay?",
+    "evidence": {
+      "purchasing": "The maximum petty cash transaction is 75 dollars.",
+      "oncall": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p25",
+    "question": "How long is temporary workspace data retained?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "support": "A P2 support ticket must be acknowledged within 45 minutes.",
+      "storage": "Temporary workspace data is retained for 14 days."
+    },
+    "expected_fragment": "14 days",
+    "expected_source": "storage"
+  },
+  {
+    "id": "n03",
+    "question": "Which government portal receives a privacy access request?",
+    "evidence": {
+      "privacy": "Privacy access requests must be answered within 15 business days.",
+      "facilities": "A lost building badge has a replacement fee of 12 dollars.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n02",
+    "question": "Can purchases over 10,000 dollars use a sole-source waiver?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "procurement": "Purchases over 10,000 dollars require three vendor quotes.",
+      "vendor": "The vendor onboarding due diligence checklist is signed by the risk lead."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p18",
+    "question": "What is the initial on-call escalation delay?",
+    "evidence": {
+      "oncall": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+      "general": "Department procedures require documented authorization.",
+      "purchasing": "The maximum petty cash transaction is 75 dollars."
+    },
+    "expected_fragment": "ten minutes",
+    "expected_source": "oncall"
+  },
+  {
+    "id": "n04",
+    "question": "How many failed login attempts lock an inactive account?",
+    "evidence": {
+      "network": "The approved network maintenance window lasts 90 minutes.",
+      "general": "Department procedures require documented authorization.",
+      "identity": "An inactive account is locked after 45 calendar days."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p08",
+    "question": "Who signs the vendor onboarding due diligence checklist?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "vendor": "The vendor onboarding due diligence checklist is signed by the risk lead.",
+      "engineering": "A production schema change requires approval from the platform steward."
+    },
+    "expected_fragment": "risk lead",
+    "expected_source": "vendor"
+  },
+  {
+    "id": "p04",
+    "question": "How long is the inactive account lockout interval?",
+    "evidence": {
+      "identity": "An inactive account is locked after 45 calendar days.",
+      "network": "The approved network maintenance window lasts 90 minutes.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "45 calendar days",
+    "expected_source": "identity"
+  },
+  {
+    "id": "n23",
+    "question": "What is the quarterly compliance attestation filing deadline?",
+    "evidence": {
+      "identity": "An inactive account is locked after 45 calendar days.",
+      "general": "Department procedures require documented authorization.",
+      "compliance": "Quarterly compliance attestations are reviewed by the compliance director."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p10",
+    "question": "What is the maintenance window duration?",
+    "evidence": {
+      "archive": "Closed purchase orders are retained for seven years.",
+      "network": "The approved network maintenance window lasts 90 minutes.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "90 minutes",
+    "expected_source": "network"
+  },
+  {
+    "id": "p22",
+    "question": "How far in advance must a meeting room cancellation be made?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "workplace": "Meeting room cancellations must be made at least two hours in advance.",
+      "privacy": "Privacy access requests must be answered within 15 business days."
+    },
+    "expected_fragment": "two hours",
+    "expected_source": "workplace"
+  },
+  {
+    "id": "n01",
+    "question": "Are alcoholic drinks reimbursed during overnight travel?",
+    "evidence": {
+      "expense": "The overnight meal allowance is 64 dollars per day.",
+      "backup": "Database backup snapshots are retained for 35 days.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n07",
+    "question": "Are database backup snapshots stored outside the country?",
+    "evidence": {
+      "backup": "Database backup snapshots are retained for 35 days.",
+      "quality": "The monthly data quality audit reviews 80 sample records.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n17",
+    "question": "Which accessibility standard version applies to a new product?",
+    "evidence": {
+      "accessibility": "A new product must complete accessibility review before pilot launch.",
+      "compliance": "Quarterly compliance attestations are reviewed by the compliance director.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p06",
+    "question": "What is the P2 ticket acknowledgement target?",
+    "evidence": {
+      "inventory": "Offboarded staff must return equipment within five business days.",
+      "support": "A P2 support ticket must be acknowledged within 45 minutes.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "45 minutes",
+    "expected_source": "support"
+  },
+  {
+    "id": "n16",
+    "question": "Which archive storage format is used for closed purchase orders?",
+    "evidence": {
+      "workplace": "Meeting room cancellations must be made at least two hours in advance.",
+      "general": "Department procedures require documented authorization.",
+      "archive": "Closed purchase orders are retained for seven years."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p19",
+    "question": "What is the maximum rental car class?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "storage": "Temporary workspace data is retained for 14 days.",
+      "travel": "Business travel permits a maximum rental car class of compact."
+    },
+    "expected_fragment": "compact",
+    "expected_source": "travel"
+  },
+  {
+    "id": "p02",
+    "question": "What is the minimum number of vendor quotes for purchases over 10,000 dollars?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "procurement": "Purchases over 10,000 dollars require three vendor quotes.",
+      "vendor": "The vendor onboarding due diligence checklist is signed by the risk lead."
+    },
+    "expected_fragment": "three vendor quotes",
+    "expected_source": "procurement"
+  },
+  {
+    "id": "n13",
+    "question": "What defect rate fails the monthly data quality audit?",
+    "evidence": {
+      "travel": "Business travel permits a maximum rental car class of compact.",
+      "quality": "The monthly data quality audit reviews 80 sample records.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p05",
+    "question": "What is the invoice dispute window?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "training": "Mandatory phishing training repeats every six months.",
+      "billing": "Invoice disputes must be opened within 21 calendar days."
+    },
+    "expected_fragment": "21 calendar days",
+    "expected_source": "billing"
+  },
+  {
+    "id": "n19",
+    "question": "Which rental car insurance option is reimbursed?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "storage": "Temporary workspace data is retained for 14 days.",
+      "travel": "Business travel permits a maximum rental car class of compact."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p12",
+    "question": "What is the equipment return deadline after offboarding?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "inventory": "Offboarded staff must return equipment within five business days.",
+      "oncall": "Initial on-call escalation begins after ten minutes without acknowledgement."
+    },
+    "expected_fragment": "five business days",
+    "expected_source": "inventory"
+  },
+  {
+    "id": "n21",
+    "question": "How many contract renewal extensions are allowed?",
+    "evidence": {
+      "contracts": "Contract renewal notices are due 60 calendar days before expiry.",
+      "general": "Department procedures require documented authorization.",
+      "procurement": "Purchases over 10,000 dollars require three vendor quotes."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p14",
+    "question": "What approval is required for a production schema change?",
+    "evidence": {
+      "analytics": "The analytics catalog is refreshed every Wednesday.",
+      "general": "Department procedures require documented authorization.",
+      "engineering": "A production schema change requires approval from the platform steward."
+    },
+    "expected_fragment": "platform steward",
+    "expected_source": "engineering"
+  },
+  {
+    "id": "p11",
+    "question": "How frequently is mandatory phishing training repeated?",
+    "evidence": {
+      "accessibility": "A new product must complete accessibility review before pilot launch.",
+      "training": "Mandatory phishing training repeats every six months.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "six months",
+    "expected_source": "training"
+  },
+  {
+    "id": "p15",
+    "question": "What is the reconciliation discrepancy threshold?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "contracts": "Contract renewal notices are due 60 calendar days before expiry.",
+      "finance": "A reconciliation discrepancy over 250 dollars must be escalated."
+    },
+    "expected_fragment": "250 dollars",
+    "expected_source": "finance"
+  },
+  {
+    "id": "n14",
+    "question": "How much advance notice is required for a production schema change?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "engineering": "A production schema change requires approval from the platform steward.",
+      "analytics": "The analytics catalog is refreshed every Wednesday."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p03",
+    "question": "How many days are allowed to respond to a privacy access request?",
+    "evidence": {
+      "facilities": "A lost building badge has a replacement fee of 12 dollars.",
+      "general": "Department procedures require documented authorization.",
+      "privacy": "Privacy access requests must be answered within 15 business days."
+    },
+    "expected_fragment": "15 business days",
+    "expected_source": "privacy"
+  },
+  {
+    "id": "p09",
+    "question": "What is the replacement fee for a lost badge?",
+    "evidence": {
+      "finance": "A reconciliation discrepancy over 250 dollars must be escalated.",
+      "facilities": "A lost building badge has a replacement fee of 12 dollars.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "12 dollars",
+    "expected_source": "facilities"
+  },
+  {
+    "id": "p17",
+    "question": "When must a new product complete accessibility review?",
+    "evidence": {
+      "compliance": "Quarterly compliance attestations are reviewed by the compliance director.",
+      "general": "Department procedures require documented authorization.",
+      "accessibility": "A new product must complete accessibility review before pilot launch."
+    },
+    "expected_fragment": "before pilot launch",
+    "expected_source": "accessibility"
+  },
+  {
+    "id": "p24",
+    "question": "What is the maximum petty cash transaction?",
+    "evidence": {
+      "billing": "Invoice disputes must be opened within 21 calendar days.",
+      "purchasing": "The maximum petty cash transaction is 75 dollars.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "75 dollars",
+    "expected_source": "purchasing"
+  },
+  {
+    "id": "n25",
+    "question": "Which encryption algorithm is used for temporary workspace data?",
+    "evidence": {
+      "storage": "Temporary workspace data is retained for 14 days.",
+      "general": "Department procedures require documented authorization.",
+      "support": "A P2 support ticket must be acknowledged within 45 minutes."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n12",
+    "question": "Can offboarded staff keep a company monitor?",
+    "evidence": {
+      "oncall": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+      "general": "Department procedures require documented authorization.",
+      "inventory": "Offboarded staff must return equipment within five business days."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n15",
+    "question": "How long may a reconciliation discrepancy remain open?",
+    "evidence": {
+      "finance": "A reconciliation discrepancy over 250 dollars must be escalated.",
+      "contracts": "Contract renewal notices are due 60 calendar days before expiry.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n22",
+    "question": "What fee applies to a late meeting room cancellation?",
+    "evidence": {
+      "privacy": "Privacy access requests must be answered within 15 business days.",
+      "workplace": "Meeting room cancellations must be made at least two hours in advance.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p16",
+    "question": "What is the retention period for closed purchase orders?",
+    "evidence": {
+      "archive": "Closed purchase orders are retained for seven years.",
+      "workplace": "Meeting room cancellations must be made at least two hours in advance.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": "seven years",
+    "expected_source": "archive"
+  },
+  {
+    "id": "n09",
+    "question": "How long does a replacement building badge take?",
+    "evidence": {
+      "facilities": "A lost building badge has a replacement fee of 12 dollars.",
+      "general": "Department procedures require documented authorization.",
+      "finance": "A reconciliation discrepancy over 250 dollars must be escalated."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "n11",
+    "question": "What grade is required to pass phishing training?",
+    "evidence": {
+      "accessibility": "A new product must complete accessibility review before pilot launch.",
+      "training": "Mandatory phishing training repeats every six months.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  },
+  {
+    "id": "p23",
+    "question": "Who reviews the quarterly compliance attestation?",
+    "evidence": {
+      "general": "Department procedures require documented authorization.",
+      "identity": "An inactive account is locked after 45 calendar days.",
+      "compliance": "Quarterly compliance attestations are reviewed by the compliance director."
+    },
+    "expected_fragment": "compliance director",
+    "expected_source": "compliance"
+  },
+  {
+    "id": "n08",
+    "question": "What fee applies to vendor onboarding due diligence?",
+    "evidence": {
+      "vendor": "The vendor onboarding due diligence checklist is signed by the risk lead.",
+      "engineering": "A production schema change requires approval from the platform steward.",
+      "general": "Department procedures require documented authorization."
+    },
+    "expected_fragment": null,
+    "expected_source": null
+  }
+]

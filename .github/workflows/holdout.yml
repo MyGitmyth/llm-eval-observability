@@ -1,0 +1,37 @@
+name: Extended 50-case local model benchmark
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'evaluation/holdout.py'
+      - 'evaluation/holdout.json'
+      - '.github/workflows/holdout.yml'
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: |
+          docker run -d --name holdout-ollama -p 127.0.0.1:11434:11434 ollama/ollama:latest
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/version; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/version
+          docker exec holdout-ollama ollama pull qwen3:0.6b
+      - run: python evaluation/holdout.py --model qwen3:0.6b --out reports/holdout.json | tee reports-summary.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: holdout-report
+          path: |
+            reports/holdout.json
+            reports-summary.txt
+      - if: always()
+        run: docker rm -f holdout-ollama || true

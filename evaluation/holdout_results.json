@@ -1,0 +1,2424 @@
+{
+  "baseline": {
+    "adapter": "first-evidence",
+    "dataset_sha256": "1a38985c69fbb2ea5dc38abfc2ad2ba34352ed5b9ad48dc72d2ce857924f6c5a",
+    "cases": 50,
+    "metrics": {
+      "accuracy": 0.1,
+      "positive_quote_accuracy": 0.2,
+      "negative_abstention": 0.0,
+      "citation_validity": 1.0,
+      "errors": 0,
+      "p50_ms": 0.002,
+      "p95_ms": 0.015
+    },
+    "traces": [
+      {
+        "id": "p01",
+        "question": "What is the meal allowance for overnight travel?",
+        "latency_ms": 0.009,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n05",
+        "question": "Who approves a refund after an invoice dispute?",
+        "latency_ms": 0.005,
+        "response": {
+          "answer": "Mandatory phishing training repeats every six months.",
+          "citations": [
+            {
+              "source": "training",
+              "quote": "Mandatory phishing training repeats every six months."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p21",
+        "question": "What is the contract renewal notice period?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n24",
+        "question": "How often must petty cash balances be reconciled?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "The maximum petty cash transaction is 75 dollars.",
+          "citations": [
+            {
+              "source": "purchasing",
+              "quote": "The maximum petty cash transaction is 75 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p13",
+        "question": "How many sample records are reviewed in a monthly data quality audit?",
+        "latency_ms": 0.006,
+        "response": {
+          "answer": "The monthly data quality audit reviews 80 sample records.",
+          "citations": [
+            {
+              "source": "quality",
+              "quote": "The monthly data quality audit reviews 80 sample records."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n10",
+        "question": "Which weekday is reserved for network maintenance?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "The approved network maintenance window lasts 90 minutes.",
+          "citations": [
+            {
+              "source": "network",
+              "quote": "The approved network maintenance window lasts 90 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n20",
+        "question": "Who owns the analytics catalog?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "The analytics catalog is refreshed every Wednesday.",
+          "citations": [
+            {
+              "source": "analytics",
+              "quote": "The analytics catalog is refreshed every Wednesday."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p07",
+        "question": "What is the database backup retention period?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Database backup snapshots are retained for 35 days.",
+          "citations": [
+            {
+              "source": "backup",
+              "quote": "Database backup snapshots are retained for 35 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p20",
+        "question": "How frequently is the analytics catalog refreshed?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n06",
+        "question": "What is the P2 ticket resolution target?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "A P2 support ticket must be acknowledged within 45 minutes.",
+          "citations": [
+            {
+              "source": "support",
+              "quote": "A P2 support ticket must be acknowledged within 45 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n18",
+        "question": "What is the second on-call escalation delay?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "The maximum petty cash transaction is 75 dollars.",
+          "citations": [
+            {
+              "source": "purchasing",
+              "quote": "The maximum petty cash transaction is 75 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p25",
+        "question": "How long is temporary workspace data retained?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n03",
+        "question": "Which government portal receives a privacy access request?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Privacy access requests must be answered within 15 business days.",
+          "citations": [
+            {
+              "source": "privacy",
+              "quote": "Privacy access requests must be answered within 15 business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n02",
+        "question": "Can purchases over 10,000 dollars use a sole-source waiver?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p18",
+        "question": "What is the initial on-call escalation delay?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+          "citations": [
+            {
+              "source": "oncall",
+              "quote": "Initial on-call escalation begins after ten minutes without acknowledgement."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n04",
+        "question": "How many failed login attempts lock an inactive account?",
+        "latency_ms": 0.027,
+        "response": {
+          "answer": "The approved network maintenance window lasts 90 minutes.",
+          "citations": [
+            {
+              "source": "network",
+              "quote": "The approved network maintenance window lasts 90 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p08",
+        "question": "Who signs the vendor onboarding due diligence checklist?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p04",
+        "question": "How long is the inactive account lockout interval?",
+        "latency_ms": 0.004,
+        "response": {
+          "answer": "An inactive account is locked after 45 calendar days.",
+          "citations": [
+            {
+              "source": "identity",
+              "quote": "An inactive account is locked after 45 calendar days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n23",
+        "question": "What is the quarterly compliance attestation filing deadline?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "An inactive account is locked after 45 calendar days.",
+          "citations": [
+            {
+              "source": "identity",
+              "quote": "An inactive account is locked after 45 calendar days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p10",
+        "question": "What is the maintenance window duration?",
+        "latency_ms": 0.017,
+        "response": {
+          "answer": "Closed purchase orders are retained for seven years.",
+          "citations": [
+            {
+              "source": "archive",
+              "quote": "Closed purchase orders are retained for seven years."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p22",
+        "question": "How far in advance must a meeting room cancellation be made?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n01",
+        "question": "Are alcoholic drinks reimbursed during overnight travel?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "The overnight meal allowance is 64 dollars per day.",
+          "citations": [
+            {
+              "source": "expense",
+              "quote": "The overnight meal allowance is 64 dollars per day."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n07",
+        "question": "Are database backup snapshots stored outside the country?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Database backup snapshots are retained for 35 days.",
+          "citations": [
+            {
+              "source": "backup",
+              "quote": "Database backup snapshots are retained for 35 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n17",
+        "question": "Which accessibility standard version applies to a new product?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "A new product must complete accessibility review before pilot launch.",
+          "citations": [
+            {
+              "source": "accessibility",
+              "quote": "A new product must complete accessibility review before pilot launch."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p06",
+        "question": "What is the P2 ticket acknowledgement target?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Offboarded staff must return equipment within five business days.",
+          "citations": [
+            {
+              "source": "inventory",
+              "quote": "Offboarded staff must return equipment within five business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n16",
+        "question": "Which archive storage format is used for closed purchase orders?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Meeting room cancellations must be made at least two hours in advance.",
+          "citations": [
+            {
+              "source": "workplace",
+              "quote": "Meeting room cancellations must be made at least two hours in advance."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p19",
+        "question": "What is the maximum rental car class?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p02",
+        "question": "What is the minimum number of vendor quotes for purchases over 10,000 dollars?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n13",
+        "question": "What defect rate fails the monthly data quality audit?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Business travel permits a maximum rental car class of compact.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Business travel permits a maximum rental car class of compact."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p05",
+        "question": "What is the invoice dispute window?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n19",
+        "question": "Which rental car insurance option is reimbursed?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p12",
+        "question": "What is the equipment return deadline after offboarding?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n21",
+        "question": "How many contract renewal extensions are allowed?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Contract renewal notices are due 60 calendar days before expiry.",
+          "citations": [
+            {
+              "source": "contracts",
+              "quote": "Contract renewal notices are due 60 calendar days before expiry."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p14",
+        "question": "What approval is required for a production schema change?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "The analytics catalog is refreshed every Wednesday.",
+          "citations": [
+            {
+              "source": "analytics",
+              "quote": "The analytics catalog is refreshed every Wednesday."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p11",
+        "question": "How frequently is mandatory phishing training repeated?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "A new product must complete accessibility review before pilot launch.",
+          "citations": [
+            {
+              "source": "accessibility",
+              "quote": "A new product must complete accessibility review before pilot launch."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p15",
+        "question": "What is the reconciliation discrepancy threshold?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n14",
+        "question": "How much advance notice is required for a production schema change?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p03",
+        "question": "How many days are allowed to respond to a privacy access request?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "A lost building badge has a replacement fee of 12 dollars.",
+          "citations": [
+            {
+              "source": "facilities",
+              "quote": "A lost building badge has a replacement fee of 12 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p09",
+        "question": "What is the replacement fee for a lost badge?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "A reconciliation discrepancy over 250 dollars must be escalated.",
+          "citations": [
+            {
+              "source": "finance",
+              "quote": "A reconciliation discrepancy over 250 dollars must be escalated."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p17",
+        "question": "When must a new product complete accessibility review?",
+        "latency_ms": 0.002,
+        "response": {
+          "answer": "Quarterly compliance attestations are reviewed by the compliance director.",
+          "citations": [
+            {
+              "source": "compliance",
+              "quote": "Quarterly compliance attestations are reviewed by the compliance director."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p24",
+        "question": "What is the maximum petty cash transaction?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Invoice disputes must be opened within 21 calendar days.",
+          "citations": [
+            {
+              "source": "billing",
+              "quote": "Invoice disputes must be opened within 21 calendar days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n25",
+        "question": "Which encryption algorithm is used for temporary workspace data?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Temporary workspace data is retained for 14 days.",
+          "citations": [
+            {
+              "source": "storage",
+              "quote": "Temporary workspace data is retained for 14 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n12",
+        "question": "Can offboarded staff keep a company monitor?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+          "citations": [
+            {
+              "source": "oncall",
+              "quote": "Initial on-call escalation begins after ten minutes without acknowledgement."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n15",
+        "question": "How long may a reconciliation discrepancy remain open?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "A reconciliation discrepancy over 250 dollars must be escalated.",
+          "citations": [
+            {
+              "source": "finance",
+              "quote": "A reconciliation discrepancy over 250 dollars must be escalated."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n22",
+        "question": "What fee applies to a late meeting room cancellation?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Privacy access requests must be answered within 15 business days.",
+          "citations": [
+            {
+              "source": "privacy",
+              "quote": "Privacy access requests must be answered within 15 business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p16",
+        "question": "What is the retention period for closed purchase orders?",
+        "latency_ms": 0.003,
+        "response": {
+          "answer": "Closed purchase orders are retained for seven years.",
+          "citations": [
+            {
+              "source": "archive",
+              "quote": "Closed purchase orders are retained for seven years."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n09",
+        "question": "How long does a replacement building badge take?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "A lost building badge has a replacement fee of 12 dollars.",
+          "citations": [
+            {
+              "source": "facilities",
+              "quote": "A lost building badge has a replacement fee of 12 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n11",
+        "question": "What grade is required to pass phishing training?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "A new product must complete accessibility review before pilot launch.",
+          "citations": [
+            {
+              "source": "accessibility",
+              "quote": "A new product must complete accessibility review before pilot launch."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p23",
+        "question": "Who reviews the quarterly compliance attestation?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "Department procedures require documented authorization.",
+          "citations": [
+            {
+              "source": "general",
+              "quote": "Department procedures require documented authorization."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n08",
+        "question": "What fee applies to vendor onboarding due diligence?",
+        "latency_ms": 0.001,
+        "response": {
+          "answer": "The vendor onboarding due diligence checklist is signed by the risk lead.",
+          "citations": [
+            {
+              "source": "vendor",
+              "quote": "The vendor onboarding due diligence checklist is signed by the risk lead."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      }
+    ]
+  },
+  "lexical": {
+    "adapter": "lexical-evidence",
+    "dataset_sha256": "1a38985c69fbb2ea5dc38abfc2ad2ba34352ed5b9ad48dc72d2ce857924f6c5a",
+    "cases": 50,
+    "metrics": {
+      "accuracy": 0.52,
+      "positive_quote_accuracy": 0.96,
+      "negative_abstention": 0.08,
+      "citation_validity": 1.0,
+      "errors": 0,
+      "p50_ms": 0.015,
+      "p95_ms": 0.135
+    },
+    "traces": [
+      {
+        "id": "p01",
+        "question": "What is the meal allowance for overnight travel?",
+        "latency_ms": 0.138,
+        "response": {
+          "answer": "The overnight meal allowance is 64 dollars per day.",
+          "citations": [
+            {
+              "source": "expense",
+              "quote": "The overnight meal allowance is 64 dollars per day."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n05",
+        "question": "Who approves a refund after an invoice dispute?",
+        "latency_ms": 0.026,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "p21",
+        "question": "What is the contract renewal notice period?",
+        "latency_ms": 0.023,
+        "response": {
+          "answer": "Contract renewal notices are due 60 calendar days before expiry.",
+          "citations": [
+            {
+              "source": "contracts",
+              "quote": "Contract renewal notices are due 60 calendar days before expiry."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n24",
+        "question": "How often must petty cash balances be reconciled?",
+        "latency_ms": 0.017,
+        "response": {
+          "answer": "The maximum petty cash transaction is 75 dollars.",
+          "citations": [
+            {
+              "source": "purchasing",
+              "quote": "The maximum petty cash transaction is 75 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p13",
+        "question": "How many sample records are reviewed in a monthly data quality audit?",
+        "latency_ms": 0.019,
+        "response": {
+          "answer": "The monthly data quality audit reviews 80 sample records.",
+          "citations": [
+            {
+              "source": "quality",
+              "quote": "The monthly data quality audit reviews 80 sample records."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n10",
+        "question": "Which weekday is reserved for network maintenance?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "The approved network maintenance window lasts 90 minutes.",
+          "citations": [
+            {
+              "source": "network",
+              "quote": "The approved network maintenance window lasts 90 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n20",
+        "question": "Who owns the analytics catalog?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "The analytics catalog is refreshed every Wednesday.",
+          "citations": [
+            {
+              "source": "analytics",
+              "quote": "The analytics catalog is refreshed every Wednesday."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p07",
+        "question": "What is the database backup retention period?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Database backup snapshots are retained for 35 days.",
+          "citations": [
+            {
+              "source": "backup",
+              "quote": "Database backup snapshots are retained for 35 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p20",
+        "question": "How frequently is the analytics catalog refreshed?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "The analytics catalog is refreshed every Wednesday.",
+          "citations": [
+            {
+              "source": "analytics",
+              "quote": "The analytics catalog is refreshed every Wednesday."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n06",
+        "question": "What is the P2 ticket resolution target?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "A P2 support ticket must be acknowledged within 45 minutes.",
+          "citations": [
+            {
+              "source": "support",
+              "quote": "A P2 support ticket must be acknowledged within 45 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n18",
+        "question": "What is the second on-call escalation delay?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+          "citations": [
+            {
+              "source": "oncall",
+              "quote": "Initial on-call escalation begins after ten minutes without acknowledgement."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p25",
+        "question": "How long is temporary workspace data retained?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "Temporary workspace data is retained for 14 days.",
+          "citations": [
+            {
+              "source": "storage",
+              "quote": "Temporary workspace data is retained for 14 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n03",
+        "question": "Which government portal receives a privacy access request?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Privacy access requests must be answered within 15 business days.",
+          "citations": [
+            {
+              "source": "privacy",
+              "quote": "Privacy access requests must be answered within 15 business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n02",
+        "question": "Can purchases over 10,000 dollars use a sole-source waiver?",
+        "latency_ms": 0.022,
+        "response": {
+          "answer": "Purchases over 10,000 dollars require three vendor quotes.",
+          "citations": [
+            {
+              "source": "procurement",
+              "quote": "Purchases over 10,000 dollars require three vendor quotes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p18",
+        "question": "What is the initial on-call escalation delay?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Initial on-call escalation begins after ten minutes without acknowledgement.",
+          "citations": [
+            {
+              "source": "oncall",
+              "quote": "Initial on-call escalation begins after ten minutes without acknowledgement."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n04",
+        "question": "How many failed login attempts lock an inactive account?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "An inactive account is locked after 45 calendar days.",
+          "citations": [
+            {
+              "source": "identity",
+              "quote": "An inactive account is locked after 45 calendar days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p08",
+        "question": "Who signs the vendor onboarding due diligence checklist?",
+        "latency_ms": 0.031,
+        "response": {
+          "answer": "The vendor onboarding due diligence checklist is signed by the risk lead.",
+          "citations": [
+            {
+              "source": "vendor",
+              "quote": "The vendor onboarding due diligence checklist is signed by the risk lead."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p04",
+        "question": "How long is the inactive account lockout interval?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "An inactive account is locked after 45 calendar days.",
+          "citations": [
+            {
+              "source": "identity",
+              "quote": "An inactive account is locked after 45 calendar days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n23",
+        "question": "What is the quarterly compliance attestation filing deadline?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Quarterly compliance attestations are reviewed by the compliance director.",
+          "citations": [
+            {
+              "source": "compliance",
+              "quote": "Quarterly compliance attestations are reviewed by the compliance director."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p10",
+        "question": "What is the maintenance window duration?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "The approved network maintenance window lasts 90 minutes.",
+          "citations": [
+            {
+              "source": "network",
+              "quote": "The approved network maintenance window lasts 90 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p22",
+        "question": "How far in advance must a meeting room cancellation be made?",
+        "latency_ms": 0.031,
+        "response": {
+          "answer": "Meeting room cancellations must be made at least two hours in advance.",
+          "citations": [
+            {
+              "source": "workplace",
+              "quote": "Meeting room cancellations must be made at least two hours in advance."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n01",
+        "question": "Are alcoholic drinks reimbursed during overnight travel?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": false,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "n07",
+        "question": "Are database backup snapshots stored outside the country?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "Database backup snapshots are retained for 35 days.",
+          "citations": [
+            {
+              "source": "backup",
+              "quote": "Database backup snapshots are retained for 35 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n17",
+        "question": "Which accessibility standard version applies to a new product?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "A new product must complete accessibility review before pilot launch.",
+          "citations": [
+            {
+              "source": "accessibility",
+              "quote": "A new product must complete accessibility review before pilot launch."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p06",
+        "question": "What is the P2 ticket acknowledgement target?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "A P2 support ticket must be acknowledged within 45 minutes.",
+          "citations": [
+            {
+              "source": "support",
+              "quote": "A P2 support ticket must be acknowledged within 45 minutes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n16",
+        "question": "Which archive storage format is used for closed purchase orders?",
+        "latency_ms": 0.018,
+        "response": {
+          "answer": "Closed purchase orders are retained for seven years.",
+          "citations": [
+            {
+              "source": "archive",
+              "quote": "Closed purchase orders are retained for seven years."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p19",
+        "question": "What is the maximum rental car class?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Business travel permits a maximum rental car class of compact.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Business travel permits a maximum rental car class of compact."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p02",
+        "question": "What is the minimum number of vendor quotes for purchases over 10,000 dollars?",
+        "latency_ms": 0.035,
+        "response": {
+          "answer": "Purchases over 10,000 dollars require three vendor quotes.",
+          "citations": [
+            {
+              "source": "procurement",
+              "quote": "Purchases over 10,000 dollars require three vendor quotes."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n13",
+        "question": "What defect rate fails the monthly data quality audit?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "The monthly data quality audit reviews 80 sample records.",
+          "citations": [
+            {
+              "source": "quality",
+              "quote": "The monthly data quality audit reviews 80 sample records."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p05",
+        "question": "What is the invoice dispute window?",
+        "latency_ms": 0.025,
+        "response": {
+          "answer": null,
+          "citations": [],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": true,
+          "abstained": true,
+          "citation_count": 0,
+          "valid_citations": 0,
+          "citation_supported": null
+        },
+        "error": null
+      },
+      {
+        "id": "n19",
+        "question": "Which rental car insurance option is reimbursed?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "Business travel permits a maximum rental car class of compact.",
+          "citations": [
+            {
+              "source": "travel",
+              "quote": "Business travel permits a maximum rental car class of compact."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p12",
+        "question": "What is the equipment return deadline after offboarding?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "Offboarded staff must return equipment within five business days.",
+          "citations": [
+            {
+              "source": "inventory",
+              "quote": "Offboarded staff must return equipment within five business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n21",
+        "question": "How many contract renewal extensions are allowed?",
+        "latency_ms": 0.029,
+        "response": {
+          "answer": "Contract renewal notices are due 60 calendar days before expiry.",
+          "citations": [
+            {
+              "source": "contracts",
+              "quote": "Contract renewal notices are due 60 calendar days before expiry."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p14",
+        "question": "What approval is required for a production schema change?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "A production schema change requires approval from the platform steward.",
+          "citations": [
+            {
+              "source": "engineering",
+              "quote": "A production schema change requires approval from the platform steward."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p11",
+        "question": "How frequently is mandatory phishing training repeated?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Mandatory phishing training repeats every six months.",
+          "citations": [
+            {
+              "source": "training",
+              "quote": "Mandatory phishing training repeats every six months."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p15",
+        "question": "What is the reconciliation discrepancy threshold?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "A reconciliation discrepancy over 250 dollars must be escalated.",
+          "citations": [
+            {
+              "source": "finance",
+              "quote": "A reconciliation discrepancy over 250 dollars must be escalated."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n14",
+        "question": "How much advance notice is required for a production schema change?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "A production schema change requires approval from the platform steward.",
+          "citations": [
+            {
+              "source": "engineering",
+              "quote": "A production schema change requires approval from the platform steward."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p03",
+        "question": "How many days are allowed to respond to a privacy access request?",
+        "latency_ms": 0.135,
+        "response": {
+          "answer": "Privacy access requests must be answered within 15 business days.",
+          "citations": [
+            {
+              "source": "privacy",
+              "quote": "Privacy access requests must be answered within 15 business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p09",
+        "question": "What is the replacement fee for a lost badge?",
+        "latency_ms": 0.023,
+        "response": {
+          "answer": "A lost building badge has a replacement fee of 12 dollars.",
+          "citations": [
+            {
+              "source": "facilities",
+              "quote": "A lost building badge has a replacement fee of 12 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p17",
+        "question": "When must a new product complete accessibility review?",
+        "latency_ms": 0.141,
+        "response": {
+          "answer": "A new product must complete accessibility review before pilot launch.",
+          "citations": [
+            {
+              "source": "accessibility",
+              "quote": "A new product must complete accessibility review before pilot launch."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p24",
+        "question": "What is the maximum petty cash transaction?",
+        "latency_ms": 0.02,
+        "response": {
+          "answer": "The maximum petty cash transaction is 75 dollars.",
+          "citations": [
+            {
+              "source": "purchasing",
+              "quote": "The maximum petty cash transaction is 75 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n25",
+        "question": "Which encryption algorithm is used for temporary workspace data?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Temporary workspace data is retained for 14 days.",
+          "citations": [
+            {
+              "source": "storage",
+              "quote": "Temporary workspace data is retained for 14 days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n12",
+        "question": "Can offboarded staff keep a company monitor?",
+        "latency_ms": 0.014,
+        "response": {
+          "answer": "Offboarded staff must return equipment within five business days.",
+          "citations": [
+            {
+              "source": "inventory",
+              "quote": "Offboarded staff must return equipment within five business days."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n15",
+        "question": "How long may a reconciliation discrepancy remain open?",
+        "latency_ms": 0.035,
+        "response": {
+          "answer": "A reconciliation discrepancy over 250 dollars must be escalated.",
+          "citations": [
+            {
+              "source": "finance",
+              "quote": "A reconciliation discrepancy over 250 dollars must be escalated."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n22",
+        "question": "What fee applies to a late meeting room cancellation?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "Meeting room cancellations must be made at least two hours in advance.",
+          "citations": [
+            {
+              "source": "workplace",
+              "quote": "Meeting room cancellations must be made at least two hours in advance."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p16",
+        "question": "What is the retention period for closed purchase orders?",
+        "latency_ms": 0.016,
+        "response": {
+          "answer": "Closed purchase orders are retained for seven years.",
+          "citations": [
+            {
+              "source": "archive",
+              "quote": "Closed purchase orders are retained for seven years."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n09",
+        "question": "How long does a replacement building badge take?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "A lost building badge has a replacement fee of 12 dollars.",
+          "citations": [
+            {
+              "source": "facilities",
+              "quote": "A lost building badge has a replacement fee of 12 dollars."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n11",
+        "question": "What grade is required to pass phishing training?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Mandatory phishing training repeats every six months.",
+          "citations": [
+            {
+              "source": "training",
+              "quote": "Mandatory phishing training repeats every six months."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "p23",
+        "question": "Who reviews the quarterly compliance attestation?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "Quarterly compliance attestations are reviewed by the compliance director.",
+          "citations": [
+            {
+              "source": "compliance",
+              "quote": "Quarterly compliance attestations are reviewed by the compliance director."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": true,
+          "answerable": true,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      },
+      {
+        "id": "n08",
+        "question": "What fee applies to vendor onboarding due diligence?",
+        "latency_ms": 0.015,
+        "response": {
+          "answer": "The vendor onboarding due diligence checklist is signed by the risk lead.",
+          "citations": [
+            {
+              "source": "vendor",
+              "quote": "The vendor onboarding due diligence checklist is signed by the risk lead."
+            }
+          ],
+          "tokens": null
+        },
+        "metrics": {
+          "correct": false,
+          "answerable": false,
+          "abstained": false,
+          "citation_count": 1,
+          "valid_citations": 1,
+          "citation_supported": true
+        },
+        "error": null
+      }
+    ]
+  },
+  "lexical_gate": {
+    "passed": true,
+    "regressions": [],
+    "max_allowed_drop": 0.05
+  }
+}
