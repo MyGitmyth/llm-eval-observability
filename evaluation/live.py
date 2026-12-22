@@ -1,5 +1,5 @@
 """Execute real local Ollama calls; never substitute a mock or call errors abstentions."""
-import argparse,json,sys,hashlib
+import argparse,json,sys,subprocess
 from pathlib import Path
 from dataclasses import asdict
 from time import perf_counter
@@ -62,7 +62,11 @@ def run(repo_root:Path,model:str,out:Path):
                 r=execute(db,planner.plan(q));return r,len(r["rows"])==1 and r["rows"][0]["value"]==expected
             track("analytics",q,sql_test)
     eval_report=evaluate(load_cases(repo_root/"llm-eval-observability/evaluation/questions.json"),Ollama(model))
-    report={"status":"executed","model":model,"model_digest":digest,"ollama_version":version,
+    source_revisions={}
+    for repo in ("enterprise-rag-platform","agentic-enterprise-assistant","conversational-data-analyst","llm-eval-observability"):
+        rev=subprocess.run(["git","rev-parse","HEAD"],cwd=repo_root/repo,capture_output=True,text=True)
+        source_revisions[repo]=rev.stdout.strip() if rev.returncode==0 else None
+    report={"source_revisions":source_revisions,"status":"executed","model":model,"model_digest":digest,"ollama_version":version,
             "scope":"small synthetic verification; RAG uses lexical retrieval with live evidence selection",
             "project_summary":{k:{"correct":sum(x["correct"] for x in v),"cases":len(v),"errors":sum(x["error"] is not None for x in v)} for k,v in results.items()},
             "projects":results,"llm_eval":eval_report}

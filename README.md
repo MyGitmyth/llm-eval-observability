@@ -14,6 +14,12 @@ flowchart LR
   M --> G[Regression gate]
 ```
 
+## Demo screenshot
+
+Captured from the actual running evaluation workbench by GitHub Actions with the synthetic deterministic benchmark.
+
+![Completed evaluation workbench](docs/demo.png)
+
 ## Interactive browser demo (v0.2)
 
 ```bash
@@ -89,7 +95,7 @@ python evaluation/run.py
 
 ## Limitations
 
-The offline adapters are deterministic, not LLMs. The optional live Ollama path is not benchmarked here. The small, authored synthetic set does not establish general model accuracy; exact-fragment and citation checks do not establish factuality, completeness or semantic grounding. No production tracing backend, public deployed dashboard or cost measurements are claimed. Trace content may contain private corpus text; use synthetic data or approved controls. See [design notes](docs/design.md).
+The offline adapters are deterministic, not LLMs. A real Qwen3 0.6B run is documented below; its outcomes are separate from the deterministic adapter metrics. The small, authored synthetic set does not establish general model accuracy; exact-fragment and citation checks do not establish factuality, completeness or semantic grounding. No production tracing backend, public deployed dashboard or cost measurements are claimed. Trace content may contain private corpus text; use synthetic data or approved controls. See [design notes](docs/design.md).
 
 
 ## Cross-project integration
@@ -110,3 +116,19 @@ python evaluation/live.py --repo-root .. --model qwen3:0.6b --out live-results.j
 ```
 
 The [live-model workflow](https://github.com/MyGitmyth/llm-eval-observability/actions/workflows/live-model.yml) uses a standard GitHub-hosted runner, Docker and a small Qwen model. Model availability and live accuracy are separate from the passing deterministic suites.
+
+
+### Initial live model findings
+
+[Measured report](evaluation/live_initial_results.json) · [GitHub Actions run](https://github.com/MyGitmyth/llm-eval-observability/actions/runs/51083284254)
+
+The first cross-project run used real local Ollama **qwen3:0.6b** on a CPU runner. It completed the following cases; the workflow correctly failed because seven planner responses were rejected.
+
+| Component | Correct | Validation / adapter errors |
+|---|---:|---:|
+| RAG evidence selection pipeline (lexical retrieval) | 4/4 | 0 |
+| Agent intent planner | 1/4 | 3 |
+| Analytics plan and SQL | 0/4 | 4 |
+| Evidence evaluation | 8/10 | 0 |
+
+The live evidence adapter achieved 75% exact citation validity, compared with 100% for the deterministic lexical adapter on this small dataset. This is a genuine limitation, not a general reliability guarantee. RAG's out-of-scope example may abstain before calling the model. No production performance claim is made. The agent and analytics planners now use constrained JSON schemas; their follow-up results will be reported separately rather than replacing the initial measurements.
