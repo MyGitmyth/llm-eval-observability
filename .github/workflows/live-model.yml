@@ -1,0 +1,55 @@
+name: Live local model smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'evaluation/live.py'
+      - '.github/workflows/live-model.yml'
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: llm-eval-observability
+      - uses: actions/checkout@v4
+        with:
+          repository: MyGitmyth/enterprise-rag-platform
+          path: enterprise-rag-platform
+      - uses: actions/checkout@v4
+        with:
+          repository: MyGitmyth/agentic-enterprise-assistant
+          path: agentic-enterprise-assistant
+      - uses: actions/checkout@v4
+        with:
+          repository: MyGitmyth/conversational-data-analyst
+          path: conversational-data-analyst
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Start Ollama and pull small CPU-friendly model
+        run: |
+          docker run -d --name portfolio-ollama -p 127.0.0.1:11434:11434 ollama/ollama:latest
+          for attempt in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/version; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/version
+          docker exec portfolio-ollama ollama pull qwen3:0.6b
+      - name: Execute real model requests (no mocks)
+        run: |
+          mkdir -p reports
+          python llm-eval-observability/evaluation/live.py --repo-root . --model qwen3:0.6b --out reports/live-results.json
+      - name: Upload measured report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-local-model-results
+          path: reports/live-results.json
+          if-no-files-found: warn
+      - name: Stop model service
+        if: always()
+        run: docker rm -f portfolio-ollama || true

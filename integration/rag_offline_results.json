@@ -1,0 +1,554 @@
+{
+  "integration": "Enterprise RAG FastAPI over localhost",
+  "mode": "extractive",
+  "dataset_sha256": "121b7c441298c27c8bd5168929327f10014585df8dbbc5d453dd71faa741a779",
+  "cases": 15,
+  "correct": 15,
+  "errors": 0,
+  "p50_ms": 1.681,
+  "traces": [
+    {
+      "question": "How many days of annual paid leave do full-time employees accrue?",
+      "expected_source": "leave.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Full-time employees accrue 18 days of annual paid leave per calendar year.",
+        "citations": [
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "section": "Annual leave",
+            "location": "lines 4-6",
+            "quote": "Full-time employees accrue 18 days of annual paid leave per calendar year."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "score": 16.02082,
+            "lexical_score": 16.02082,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "153f13c4ea0c9654",
+            "source": "leave.md",
+            "score": 5.79945,
+            "lexical_score": 5.79945,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "e59b46f8e8e8c3b2",
+            "source": "travel.md",
+            "score": 1.69509,
+            "lexical_score": 1.69509,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 17.788
+    },
+    {
+      "question": "How many unused annual leave days can employees carry over?",
+      "expected_source": "leave.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Employees may carry over up to 5 unused annual leave days into the next calendar year.",
+        "citations": [
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "section": "Annual leave",
+            "location": "lines 4-6",
+            "quote": "Employees may carry over up to 5 unused annual leave days into the next calendar year."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "score": 14.1968,
+            "lexical_score": 14.1968,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "153f13c4ea0c9654",
+            "source": "leave.md",
+            "score": 5.79945,
+            "lexical_score": 5.79945,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "e59b46f8e8e8c3b2",
+            "source": "travel.md",
+            "score": 1.69509,
+            "lexical_score": 1.69509,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 2.054
+    },
+    {
+      "question": "When must annual leave requests be submitted before planned absence?",
+      "expected_source": "leave.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Submit annual leave requests through the employee portal at least 10 business days before the planned absence.",
+        "citations": [
+          {
+            "chunk_id": "153f13c4ea0c9654",
+            "source": "leave.md",
+            "section": "Leave requests",
+            "location": "lines 8-9",
+            "quote": "Submit annual leave requests through the employee portal at least 10 business days before the planned absence."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "153f13c4ea0c9654",
+            "source": "leave.md",
+            "score": 13.42267,
+            "lexical_score": 13.42267,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "score": 4.98608,
+            "lexical_score": 4.98608,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "e2148c6da5f5832f",
+            "source": "travel.md",
+            "score": 3.01949,
+            "lexical_score": 3.01949,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.82
+    },
+    {
+      "question": "What authentication do privileged accounts require?",
+      "expected_source": "security.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Privileged accounts require phishing-resistant multifactor authentication.",
+        "citations": [
+          {
+            "chunk_id": "98256fd6c59d2d5f",
+            "source": "security.md",
+            "section": "Password and access controls",
+            "location": "lines 4-6",
+            "quote": "Privileged accounts require phishing-resistant multifactor authentication."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "98256fd6c59d2d5f",
+            "source": "security.md",
+            "score": 7.97115,
+            "lexical_score": 7.97115,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "b007ae95427cc020",
+            "source": "procurement.md",
+            "score": 1.58062,
+            "lexical_score": 1.58062,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.774
+    },
+    {
+      "question": "How soon must security incidents be reported after discovery?",
+      "expected_source": "security.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Report suspected security incidents to the security operations team within 1 hour of discovery.",
+        "citations": [
+          {
+            "chunk_id": "31b707c175e7304d",
+            "source": "security.md",
+            "section": "Security incidents",
+            "location": "lines 8-9",
+            "quote": "Report suspected security incidents to the security operations team within 1 hour of discovery."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "31b707c175e7304d",
+            "source": "security.md",
+            "score": 8.86857,
+            "lexical_score": 8.86857,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "08bc4caef2b4624b",
+            "source": "data-retention.md",
+            "score": 3.55906,
+            "lexical_score": 3.55906,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "35bbd872dc8632f1",
+            "source": "support.md",
+            "score": 2.03976,
+            "lexical_score": 2.03976,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 3.47
+    },
+    {
+      "question": "When must expense reimbursement claims be submitted?",
+      "expected_source": "travel.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Expense reimbursement claims must be submitted within 30 calendar days of a completed trip.",
+        "citations": [
+          {
+            "chunk_id": "e2148c6da5f5832f",
+            "source": "travel.md",
+            "section": "Expense reimbursement",
+            "location": "lines 4-6",
+            "quote": "Expense reimbursement claims must be submitted within 30 calendar days of a completed trip."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "e2148c6da5f5832f",
+            "source": "travel.md",
+            "score": 10.93437,
+            "lexical_score": 10.93437,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "score": 1.4019,
+            "lexical_score": 1.4019,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "08bc4caef2b4624b",
+            "source": "data-retention.md",
+            "score": 1.39349,
+            "lexical_score": 1.39349,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.615
+    },
+    {
+      "question": "What is the nightly limit for standard hotel rooms?",
+      "expected_source": "travel.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Employees may book standard hotel rooms up to 180 dollars per night before taxes unless a manager approves an exception.",
+        "citations": [
+          {
+            "chunk_id": "e59b46f8e8e8c3b2",
+            "source": "travel.md",
+            "section": "Accommodation",
+            "location": "lines 8-8",
+            "quote": "Employees may book standard hotel rooms up to 180 dollars per night before taxes unless a manager approves an exception."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "e59b46f8e8e8c3b2",
+            "source": "travel.md",
+            "score": 6.6609,
+            "lexical_score": 6.6609,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 2.053
+    },
+    {
+      "question": "Who approves purchase orders above 5000 dollars?",
+      "expected_source": "procurement.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Purchase orders above 5000 dollars require written approval from the finance director.",
+        "citations": [
+          {
+            "chunk_id": "b007ae95427cc020",
+            "source": "procurement.md",
+            "section": "Purchase approval",
+            "location": "lines 4-6",
+            "quote": "Purchase orders above 5000 dollars require written approval from the finance director."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "b007ae95427cc020",
+            "source": "procurement.md",
+            "score": 10.74756,
+            "lexical_score": 10.74756,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "e59b46f8e8e8c3b2",
+            "source": "travel.md",
+            "score": 3.56944,
+            "lexical_score": 3.56944,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "e2148c6da5f5832f",
+            "source": "travel.md",
+            "score": 2.77617,
+            "lexical_score": 2.77617,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.681
+    },
+    {
+      "question": "What must new suppliers complete before a first purchase order?",
+      "expected_source": "procurement.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] New suppliers must complete vendor onboarding and a risk assessment before the first purchase order is released.",
+        "citations": [
+          {
+            "chunk_id": "dce84a77035b84d3",
+            "source": "procurement.md",
+            "section": "Vendor onboarding",
+            "location": "lines 8-8",
+            "quote": "New suppliers must complete vendor onboarding and a risk assessment before the first purchase order is released."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "dce84a77035b84d3",
+            "source": "procurement.md",
+            "score": 16.42603,
+            "lexical_score": 16.42603,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "b007ae95427cc020",
+            "source": "procurement.md",
+            "score": 2.28497,
+            "lexical_score": 2.28497,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "score": 1.4019,
+            "lexical_score": 1.4019,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.71
+    },
+    {
+      "question": "How long are anonymized analytics event records retained?",
+      "expected_source": "data-retention.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Anonymized analytics event records are retained for 24 months.",
+        "citations": [
+          {
+            "chunk_id": "57a2745927495754",
+            "source": "data-retention.md",
+            "section": "Analytics records",
+            "location": "lines 4-6",
+            "quote": "Anonymized analytics event records are retained for 24 months."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "57a2745927495754",
+            "source": "data-retention.md",
+            "score": 12.64377,
+            "lexical_score": 12.64377,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "08bc4caef2b4624b",
+            "source": "data-retention.md",
+            "score": 2.16557,
+            "lexical_score": 2.16557,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.528
+    },
+    {
+      "question": "What is the initial response time for priority one outage tickets?",
+      "expected_source": "support.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Priority one outage tickets must receive an initial response within 15 minutes.",
+        "citations": [
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "section": "Service levels",
+            "location": "lines 4-6",
+            "quote": "Priority one outage tickets must receive an initial response within 15 minutes."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "score": 13.48465,
+            "lexical_score": 13.48465,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "35bbd872dc8632f1",
+            "source": "support.md",
+            "score": 4.07952,
+            "lexical_score": 4.07952,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "1af1a2a1b3115743",
+            "source": "leave.md",
+            "score": 1.82402,
+            "lexical_score": 1.82402,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.319
+    },
+    {
+      "question": "Who receives escalated unresolved priority one outages?",
+      "expected_source": "support.md",
+      "correct": true,
+      "result": {
+        "status": "evidence_found",
+        "answer": "[1] Escalate unresolved priority one outages to the incident commander after 30 minutes.",
+        "citations": [
+          {
+            "chunk_id": "35bbd872dc8632f1",
+            "source": "support.md",
+            "section": "Escalation",
+            "location": "lines 8-8",
+            "quote": "Escalate unresolved priority one outages to the incident commander after 30 minutes."
+          }
+        ],
+        "retrieval": [
+          {
+            "chunk_id": "35bbd872dc8632f1",
+            "source": "support.md",
+            "score": 9.42305,
+            "lexical_score": 9.42305,
+            "dense_score": null
+          },
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "score": 3.65927,
+            "lexical_score": 3.65927,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.447
+    },
+    {
+      "question": "What is the cafeteria lunch menu?",
+      "expected_source": null,
+      "correct": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "No sufficiently relevant verified passage was found.",
+        "citations": [],
+        "retrieval": [],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.126
+    },
+    {
+      "question": "Which dental insurer covers orthodontics?",
+      "expected_source": null,
+      "correct": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "No sufficiently relevant verified passage was found.",
+        "citations": [],
+        "retrieval": [],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.232
+    },
+    {
+      "question": "What are the parking garage opening hours?",
+      "expected_source": null,
+      "correct": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "No sufficiently relevant verified passage was found.",
+        "citations": [],
+        "retrieval": [
+          {
+            "chunk_id": "8ecdbe71043d53f5",
+            "source": "support.md",
+            "score": 1.9394,
+            "lexical_score": 1.9394,
+            "dense_score": null
+          }
+        ],
+        "mode": "extractive"
+      },
+      "error": null,
+      "latency_ms": 1.328
+    }
+  ]
+}
